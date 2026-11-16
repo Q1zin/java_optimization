@@ -1,0 +1,166 @@
+Classfile /Users/q1zin/Library/Application Support/com.logarithmica.my-logarithmica/562ce0ab-6f47-4496-9354-9cd5f7ae7cf9/java_optimization/recaf/Main.class
+  Last modified 16 нояб. 2026 г.; size 870 bytes
+  SHA-256 checksum 565c2d1af638ddc2bc505669b8d4be4ccdc81ed2d24b3633834c6412878f44b2
+  Compiled from "Main.java"
+public class Main
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // Main
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 6, attributes: 1
+Constant pool:
+   #1 = Methodref          #2.#3          // java/lang/Object."<init>":()V
+   #2 = Class              #4             // java/lang/Object
+   #3 = NameAndType        #5:#6          // "<init>":()V
+   #4 = Utf8               java/lang/Object
+   #5 = Utf8               <init>
+   #6 = Utf8               ()V
+   #7 = Fieldref           #8.#9          // Main.value:I
+   #8 = Class              #10            // Main
+   #9 = NameAndType        #11:#12        // value:I
+  #10 = Utf8               Main
+  #11 = Utf8               value
+  #12 = Utf8               I
+  #13 = Methodref          #14.#15        // java/lang/String.length:()I
+  #14 = Class              #16            // java/lang/String
+  #15 = NameAndType        #17:#18        // length:()I
+  #16 = Utf8               java/lang/String
+  #17 = Utf8               length
+  #18 = Utf8               ()I
+  #19 = Methodref          #8.#20         // Main.getValue:()I
+  #20 = NameAndType        #21:#18        // getValue:()I
+  #21 = Utf8               getValue
+  #22 = Fieldref           #23.#24        // java/lang/System.out:Ljava/io/PrintStream;
+  #23 = Class              #25            // java/lang/System
+  #24 = NameAndType        #26:#27        // out:Ljava/io/PrintStream;
+  #25 = Utf8               java/lang/System
+  #26 = Utf8               out
+  #27 = Utf8               Ljava/io/PrintStream;
+  #28 = String             #29            // Ку, как дела?
+  #29 = Utf8               Ку, как дела?
+  #30 = Methodref          #8.#31         // Main.stringLength:(Ljava/lang/String;)I
+  #31 = NameAndType        #32:#33        // stringLength:(Ljava/lang/String;)I
+  #32 = Utf8               stringLength
+  #33 = Utf8               (Ljava/lang/String;)I
+  #34 = Methodref          #35.#36        // java/io/PrintStream.println:(I)V
+  #35 = Class              #37            // java/io/PrintStream
+  #36 = NameAndType        #38:#39        // println:(I)V
+  #37 = Utf8               java/io/PrintStream
+  #38 = Utf8               println
+  #39 = Utf8               (I)V
+  #40 = Methodref          #8.#3          // Main."<init>":()V
+  #41 = Methodref          #8.#42         // Main.getGetValue:(LMain;)I
+  #42 = NameAndType        #43:#44        // getGetValue:(LMain;)I
+  #43 = Utf8               getGetValue
+  #44 = Utf8               (LMain;)I
+  #45 = Methodref          #8.#46         // Main.setValue:(LMain;I)V
+  #46 = NameAndType        #47:#48        // setValue:(LMain;I)V
+  #47 = Utf8               setValue
+  #48 = Utf8               (LMain;I)V
+  #49 = Utf8               Code
+  #50 = Utf8               LineNumberTable
+  #51 = Utf8               main
+  #52 = Utf8               ([Ljava/lang/String;)V
+  #53 = Utf8               SourceFile
+  #54 = Utf8               Main.java
+{
+  private int value;
+    descriptor: I
+    flags: (0x0002) ACC_PRIVATE
+
+  public Main();
+    descriptor: ()V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=1, args_size=1
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: sipush        228
+         8: putfield      #7                  // Field value:I
+        11: return
+      LineNumberTable:
+        line 1: 0
+        line 2: 4
+
+  public int getValue();
+    descriptor: ()I
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: getfield      #7                  // Field value:I
+         4: ireturn
+      LineNumberTable:
+        line 5: 0
+
+  public static int stringLength(java.lang.String);
+    descriptor: (Ljava/lang/String;)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokevirtual #13                 // Method java/lang/String.length:()I
+         4: ireturn
+      LineNumberTable:
+        line 9: 0
+
+  public static int getGetValue(Main);
+    descriptor: (LMain;)I
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=1, locals=1, args_size=1
+         0: aload_0
+         1: invokevirtual #19                 // Method getValue:()I
+         4: ireturn
+      LineNumberTable:
+        line 13: 0
+
+  public static void setValue(Main, int);
+    descriptor: (LMain;I)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: iload_1
+         2: putfield      #7                  // Field value:I
+         5: return
+      LineNumberTable:
+        line 17: 0
+        line 18: 5
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=2, locals=2, args_size=1
+         0: getstatic     #22                 // Field java/lang/System.out:Ljava/io/PrintStream;
+         3: ldc           #28                 // String Ку, как дела?
+         5: invokestatic  #30                 // Method stringLength:(Ljava/lang/String;)I
+         8: invokevirtual #34                 // Method java/io/PrintStream.println:(I)V
+        11: new           #8                  // class Main
+        14: dup
+        15: invokespecial #40                 // Method "<init>":()V
+        18: astore_1
+        19: getstatic     #22                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        22: aload_1
+        23: invokestatic  #41                 // Method getGetValue:(LMain;)I
+        26: invokevirtual #34                 // Method java/io/PrintStream.println:(I)V
+        29: aload_1
+        30: bipush        100
+        32: invokestatic  #45                 // Method setValue:(LMain;I)V
+        35: getstatic     #22                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        38: aload_1
+        39: invokestatic  #41                 // Method getGetValue:(LMain;)I
+        42: invokevirtual #34                 // Method java/io/PrintStream.println:(I)V
+        45: return
+      LineNumberTable:
+        line 21: 0
+        line 23: 11
+        line 24: 19
+        line 26: 29
+        line 27: 35
+        line 28: 45
+}
+SourceFile: "Main.java"

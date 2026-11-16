@@ -49,5 +49,12 @@ public class Item {
         for (Item item : list) {
             System.out.println(item.value);
         }
+
+        // Iterator<Item> iterator = list.iterator();
+
+        // while (iterator.hasNext()) {
+        //     Item item = iterator.next();
+        //     System.out.println(item.value);
+        // }
     }
 }

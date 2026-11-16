@@ -1,0 +1,366 @@
+Classfile /Users/q1zin/Library/Application Support/com.logarithmica.my-logarithmica/562ce0ab-6f47-4496-9354-9cd5f7ae7cf9/java_optimization/recaf/Item.class
+  Last modified 15 нояб. 2026 г.; size 1942 bytes
+  SHA-256 checksum 506ccf9e3b523a6ae053ec3f9789546541ce23a04e9abe14de769fc09a4d084e
+  Compiled from "Item.java"
+public class Item
+  minor version: 0
+  major version: 65
+  flags: (0x0021) ACC_PUBLIC, ACC_SUPER
+  this_class: #8                          // Item
+  super_class: #2                         // java/lang/Object
+  interfaces: 0, fields: 1, methods: 3, attributes: 1
+Constant pool:
+    #1 = Methodref          #2.#3         // java/lang/Object."<init>":()V
+    #2 = Class              #4            // java/lang/Object
+    #3 = NameAndType        #5:#6         // "<init>":()V
+    #4 = Utf8               java/lang/Object
+    #5 = Utf8               <init>
+    #6 = Utf8               ()V
+    #7 = Fieldref           #8.#9         // Item.value:I
+    #8 = Class              #10           // Item
+    #9 = NameAndType        #11:#12       // value:I
+   #10 = Utf8               Item
+   #11 = Utf8               value
+   #12 = Utf8               I
+   #13 = InterfaceMethodref #14.#15       // java/util/List.size:()I
+   #14 = Class              #16           // java/util/List
+   #15 = NameAndType        #17:#18       // size:()I
+   #16 = Utf8               java/util/List
+   #17 = Utf8               size
+   #18 = Utf8               ()I
+   #19 = InterfaceMethodref #14.#20       // java/util/List.subList:(II)Ljava/util/List;
+   #20 = NameAndType        #21:#22       // subList:(II)Ljava/util/List;
+   #21 = Utf8               subList
+   #22 = Utf8               (II)Ljava/util/List;
+   #23 = Methodref          #8.#24        // Item.sort:(Ljava/util/List;)Ljava/util/List;
+   #24 = NameAndType        #25:#26       // sort:(Ljava/util/List;)Ljava/util/List;
+   #25 = Utf8               sort
+   #26 = Utf8               (Ljava/util/List;)Ljava/util/List;
+   #27 = Class              #28           // java/util/ArrayList
+   #28 = Utf8               java/util/ArrayList
+   #29 = Methodref          #27.#3        // java/util/ArrayList."<init>":()V
+   #30 = InterfaceMethodref #14.#31       // java/util/List.get:(I)Ljava/lang/Object;
+   #31 = NameAndType        #32:#33       // get:(I)Ljava/lang/Object;
+   #32 = Utf8               get
+   #33 = Utf8               (I)Ljava/lang/Object;
+   #34 = InterfaceMethodref #14.#35       // java/util/List.add:(Ljava/lang/Object;)Z
+   #35 = NameAndType        #36:#37       // add:(Ljava/lang/Object;)Z
+   #36 = Utf8               add
+   #37 = Utf8               (Ljava/lang/Object;)Z
+   #38 = Class              #39           // java/util/Random
+   #39 = Utf8               java/util/Random
+   #40 = Methodref          #38.#3        // java/util/Random."<init>":()V
+   #41 = Methodref          #38.#42       // java/util/Random.nextInt:(I)I
+   #42 = NameAndType        #43:#44       // nextInt:(I)I
+   #43 = Utf8               nextInt
+   #44 = Utf8               (I)I
+   #45 = Methodref          #8.#46        // Item."<init>":(I)V
+   #46 = NameAndType        #5:#47        // "<init>":(I)V
+   #47 = Utf8               (I)V
+   #48 = InterfaceMethodref #14.#49       // java/util/List.iterator:()Ljava/util/Iterator;
+   #49 = NameAndType        #50:#51       // iterator:()Ljava/util/Iterator;
+   #50 = Utf8               iterator
+   #51 = Utf8               ()Ljava/util/Iterator;
+   #52 = InterfaceMethodref #53.#54       // java/util/Iterator.hasNext:()Z
+   #53 = Class              #55           // java/util/Iterator
+   #54 = NameAndType        #56:#57       // hasNext:()Z
+   #55 = Utf8               java/util/Iterator
+   #56 = Utf8               hasNext
+   #57 = Utf8               ()Z
+   #58 = InterfaceMethodref #53.#59       // java/util/Iterator.next:()Ljava/lang/Object;
+   #59 = NameAndType        #60:#61       // next:()Ljava/lang/Object;
+   #60 = Utf8               next
+   #61 = Utf8               ()Ljava/lang/Object;
+   #62 = Fieldref           #63.#64       // java/lang/System.out:Ljava/io/PrintStream;
+   #63 = Class              #65           // java/lang/System
+   #64 = NameAndType        #66:#67       // out:Ljava/io/PrintStream;
+   #65 = Utf8               java/lang/System
+   #66 = Utf8               out
+   #67 = Utf8               Ljava/io/PrintStream;
+   #68 = Methodref          #69.#70       // java/io/PrintStream.println:(I)V
+   #69 = Class              #71           // java/io/PrintStream
+   #70 = NameAndType        #72:#47       // println:(I)V
+   #71 = Utf8               java/io/PrintStream
+   #72 = Utf8               println
+   #73 = Utf8               Code
+   #74 = Utf8               LineNumberTable
+   #75 = Utf8               LocalVariableTable
+   #76 = Utf8               this
+   #77 = Utf8               LItem;
+   #78 = Utf8               list
+   #79 = Utf8               Ljava/util/List;
+   #80 = Utf8               mid
+   #81 = Utf8               left
+   #82 = Utf8               right
+   #83 = Utf8               result
+   #84 = Utf8               i
+   #85 = Utf8               j
+   #86 = Utf8               LocalVariableTypeTable
+   #87 = Utf8               Ljava/util/List<LItem;>;
+   #88 = Utf8               StackMapTable
+   #89 = Utf8               Signature
+   #90 = Utf8               (Ljava/util/List<LItem;>;)Ljava/util/List<LItem;>;
+   #91 = Utf8               main
+   #92 = Utf8               ([Ljava/lang/String;)V
+   #93 = Utf8               item
+   #94 = Utf8               args
+   #95 = Utf8               [Ljava/lang/String;
+   #96 = Utf8               random
+   #97 = Utf8               Ljava/util/Random;
+   #98 = Utf8               SourceFile
+   #99 = Utf8               Item.java
+{
+  private int value;
+    descriptor: I
+    flags: (0x0002) ACC_PRIVATE
+
+  public Item(int);
+    descriptor: (I)V
+    flags: (0x0001) ACC_PUBLIC
+    Code:
+      stack=2, locals=2, args_size=2
+         0: aload_0
+         1: invokespecial #1                  // Method java/lang/Object."<init>":()V
+         4: aload_0
+         5: iload_1
+         6: putfield      #7                  // Field value:I
+         9: return
+      LineNumberTable:
+        line 8: 0
+        line 9: 4
+        line 10: 9
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0      10     0  this   LItem;
+            0      10     1 value   I-
+
+  public static java.util.List<Item> sort(java.util.List<Item>);
+    descriptor: (Ljava/util/List;)Ljava/util/List;
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=3, locals=7, args_size=1
+         0: aload_0
+         1: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+         6: iconst_1
+         7: if_icmpgt     12
+        10: aload_0
+        11: areturn
+        12: aload_0
+        13: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+        18: iconst_2
+        19: idiv
+        20: istore_1
+        21: aload_0
+        22: iconst_0
+        23: iload_1
+        24: invokeinterface #19,  3           // InterfaceMethod java/util/List.subList:(II)Ljava/util/List;
+        29: invokestatic  #23                 // Method sort:(Ljava/util/List;)Ljava/util/List;
+        32: astore_2
+        33: aload_0
+        34: iload_1
+        35: aload_0
+        36: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+        41: invokeinterface #19,  3           // InterfaceMethod java/util/List.subList:(II)Ljava/util/List;
+        46: invokestatic  #23                 // Method sort:(Ljava/util/List;)Ljava/util/List;
+        49: astore_3
+        50: new           #27                 // class java/util/ArrayList
+        53: dup
+        54: invokespecial #29                 // Method java/util/ArrayList."<init>":()V
+        57: astore        4
+        59: iconst_0
+        60: istore        5
+        62: iconst_0
+        63: istore        6
+        65: iload         5
+        67: aload_2
+        68: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+        73: if_icmpge     168
+        76: iload         6
+        78: aload_3
+        79: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+        84: if_icmpge     168
+        87: aload_2
+        88: iload         5
+        90: invokeinterface #30,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+        95: checkcast     #8                  // class Item
+        98: getfield      #7                  // Field value:I
+       101: aload_3
+       102: iload         6
+       104: invokeinterface #30,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       109: checkcast     #8                  // class Item
+       112: getfield      #7                  // Field value:I
+       115: if_icmpgt     143
+       118: aload         4
+       120: aload_2
+       121: iload         5
+       123: iinc          5, 1
+       126: invokeinterface #30,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       131: checkcast     #8                  // class Item
+       134: invokeinterface #34,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       139: pop
+       140: goto          65
+       143: aload         4
+       145: aload_3
+       146: iload         6
+       148: iinc          6, 1
+       151: invokeinterface #30,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       156: checkcast     #8                  // class Item
+       159: invokeinterface #34,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       164: pop
+       165: goto          65
+       168: iload         5
+       170: aload_2
+       171: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+       176: if_icmpge     204
+       179: aload         4
+       181: aload_2
+       182: iload         5
+       184: iinc          5, 1
+       187: invokeinterface #30,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       192: checkcast     #8                  // class Item
+       195: invokeinterface #34,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       200: pop
+       201: goto          168
+       204: iload         6
+       206: aload_3
+       207: invokeinterface #13,  1           // InterfaceMethod java/util/List.size:()I
+       212: if_icmpge     240
+       215: aload         4
+       217: aload_3
+       218: iload         6
+       220: iinc          6, 1
+       223: invokeinterface #30,  2           // InterfaceMethod java/util/List.get:(I)Ljava/lang/Object;
+       228: checkcast     #8                  // class Item
+       231: invokeinterface #34,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+       236: pop
+       237: goto          204
+       240: aload         4
+       242: areturn
+      LineNumberTable:
+        line 13: 0
+        line 14: 10
+        line 17: 12
+        line 18: 21
+        line 19: 33
+        line 21: 50
+        line 22: 59
+        line 23: 62
+        line 24: 65
+        line 25: 87
+        line 26: 118
+        line 28: 143
+        line 31: 168
+        line 32: 179
+        line 34: 204
+        line 35: 215
+        line 37: 240
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+            0     243     0  list   Ljava/util/List;
+           21     222     1   mid   I
+           33     210     2  left   Ljava/util/List;
+           50     193     3 right   Ljava/util/List;
+           59     184     4 result   Ljava/util/List;
+           62     181     5     i   I
+           65     178     6     j   I
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+            0     243     0  list   Ljava/util/List<LItem;>;
+           33     210     2  left   Ljava/util/List<LItem;>;
+           50     193     3 right   Ljava/util/List<LItem;>;
+           59     184     4 result   Ljava/util/List<LItem;>;
+      StackMapTable: number_of_entries = 6
+        frame_type = 12 /* same */
+        frame_type = 255 /* full_frame */
+          offset_delta = 52
+          locals = [ class java/util/List, int, class java/util/List, class java/util/List, class java/util/List, int, int ]
+          stack = []
+        frame_type = 251 /* same_frame_extended */
+          offset_delta = 77
+        frame_type = 24 /* same */
+        frame_type = 35 /* same */
+        frame_type = 35 /* same */
+    Signature: #90                          // (Ljava/util/List<LItem;>;)Ljava/util/List<LItem;>;
+
+  public static void main(java.lang.String[]);
+    descriptor: ([Ljava/lang/String;)V
+    flags: (0x0009) ACC_PUBLIC, ACC_STATIC
+    Code:
+      stack=5, locals=5, args_size=1
+         0: new           #38                 // class java/util/Random
+         3: dup
+         4: invokespecial #40                 // Method java/util/Random."<init>":()V
+         7: astore_1
+         8: new           #27                 // class java/util/ArrayList
+        11: dup
+        12: invokespecial #29                 // Method java/util/ArrayList."<init>":()V
+        15: astore_2
+        16: iconst_0
+        17: istore_3
+        18: iload_3
+        19: bipush        10
+        21: if_icmpge     50
+        24: aload_2
+        25: new           #8                  // class Item
+        28: dup
+        29: aload_1
+        30: bipush        100
+        32: invokevirtual #41                 // Method java/util/Random.nextInt:(I)I
+        35: invokespecial #45                 // Method "<init>":(I)V
+        38: invokeinterface #34,  2           // InterfaceMethod java/util/List.add:(Ljava/lang/Object;)Z
+        43: pop
+        44: iinc          3, 1
+        47: goto          18
+        50: aload_2
+        51: invokestatic  #23                 // Method sort:(Ljava/util/List;)Ljava/util/List;
+        54: astore_2
+        55: aload_2
+        56: invokeinterface #48,  1           // InterfaceMethod java/util/List.iterator:()Ljava/util/Iterator;
+        61: astore_3
+        62: aload_3
+        63: invokeinterface #52,  1           // InterfaceMethod java/util/Iterator.hasNext:()Z
+        68: ifeq          96
+        71: aload_3
+        72: invokeinterface #58,  1           // InterfaceMethod java/util/Iterator.next:()Ljava/lang/Object;
+        77: checkcast     #8                  // class Item
+        80: astore        4
+        82: getstatic     #62                 // Field java/lang/System.out:Ljava/io/PrintStream;
+        85: aload         4
+        87: getfield      #7                  // Field value:I
+        90: invokevirtual #68                 // Method java/io/PrintStream.println:(I)V
+        93: goto          62
+        96: return
+      LineNumberTable:
+        line 41: 0
+        line 42: 8
+        line 43: 16
+        line 44: 24
+        line 43: 44
+        line 47: 50
+        line 49: 55
+        line 50: 82
+        line 51: 93
+        line 52: 96
+      LocalVariableTable:
+        Start  Length  Slot  Name   Signature
+           18      32     3     i   I
+           82      11     4  item   LItem;
+            0      97     0  args   [Ljava/lang/String;
+            8      89     1 random   Ljava/util/Random;
+           16      81     2  list   Ljava/util/List;
+      LocalVariableTypeTable:
+        Start  Length  Slot  Name   Signature
+           16      81     2  list   Ljava/util/List<LItem;>;
+      StackMapTable: number_of_entries = 4
+        frame_type = 254 /* append */
+          offset_delta = 18
+          locals = [ class java/util/Random, class java/util/List, int ]
+        frame_type = 250 /* chop */
+          offset_delta = 31
+        frame_type = 252 /* append */
+          offset_delta = 11
+          locals = [ class java/util/Iterator ]
+        frame_type = 250 /* chop */
+          offset_delta = 33
+}
+SourceFile: "Item.java"
